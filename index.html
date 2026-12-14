@@ -44,21 +44,22 @@ section{padding:92px 0}
 .header-in{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:72px}
 .logo{text-decoration:none;font-family:Georgia,serif;font-size:1.45rem;letter-spacing:.18em;color:var(--green2)}
 .logo small{display:block;font-family:inherit;font-size:.58rem;letter-spacing:.28em;color:var(--terra);margin-top:-4px}
+.logo img{height:42px;width:auto;object-fit:contain}
 .nav{display:flex;gap:24px;font-size:.92rem;font-weight:700}
 .nav a{text-decoration:none}
 .header .btn{min-height:44px;padding:9px 18px}
 
 /* hero */
 .hero{position:relative;overflow:hidden;padding:64px 0 76px;background:linear-gradient(135deg,#fffaf2 0%,#f7ead9 58%,#e9f0e9 100%)}
-.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:54px;align-items:center}
+.hero-grid{display:grid;grid-template-columns:.88fr 1.12fr;gap:44px;align-items:center}
 .hero h1{font-family:"Hiragino Mincho ProN","Yu Mincho",YuMincho,serif;font-size:clamp(2.75rem,6.2vw,5.35rem);font-weight:600;letter-spacing:.035em}
 .hero h1 em{font-style:normal;color:var(--green)}
 .hero-copy{font-size:1.13rem;color:#554c43;margin:26px 0}
 .hero-actions{display:flex;flex-wrap:wrap;gap:13px;margin:30px 0 24px}
 .hero-note{font-size:.9rem;color:var(--muted)}
 .hero-visual{position:relative}
-.hero-main{width:100%;height:620px;object-fit:cover;border-radius:38px;box-shadow:var(--shadow)}
-.hero-card{position:absolute;left:-34px;bottom:34px;width:min(360px,86%);padding:22px 24px;border-radius:24px;background:rgba(255,253,248,.96);box-shadow:var(--shadow);border:1px solid #fff}
+.hero-main{width:100%;height:720px;object-fit:cover;object-position:center;border-radius:38px;box-shadow:var(--shadow)}
+.hero-card{position:absolute;left:22px;bottom:22px;width:min(330px,82%);padding:18px 20px;border-radius:24px;background:rgba(255,253,248,.96);box-shadow:var(--shadow);border:1px solid #fff}
 .hero-card strong{display:block;font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:1.35rem;line-height:1.45;color:var(--green2)}
 .hero-card p{margin:8px 0 0;color:var(--muted);font-size:.94rem;line-height:1.65}
 .hero-badge{position:absolute;top:24px;right:24px;padding:10px 16px;border-radius:999px;background:var(--terra);color:#fff;font-weight:900;box-shadow:0 12px 28px rgba(138,77,37,.28)}
@@ -99,6 +100,8 @@ section{padding:92px 0}
 .exp li{position:relative;padding-left:1.45em;margin:7px 0}
 .exp li:before{content:"✓";position:absolute;left:0;color:var(--terra);font-weight:900}
 .exp .btn{margin-top:auto;width:100%}
+.exp-thumbs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 22px}
+.exp-thumbs img{width:100%;height:112px;object-fit:cover;border-radius:16px}
 .price{display:flex;align-items:baseline;gap:8px;margin:4px 0 16px;color:var(--green2)}
 .price strong{font-size:1.65rem;line-height:1}
 .price span{font-size:.9rem;color:var(--muted)}
@@ -137,6 +140,7 @@ section{padding:92px 0}
 .store-actions{display:grid;grid-template-columns:1fr 1fr;gap:11px;margin-top:24px}
 .store-actions .wide{grid-column:1/-1}
 .store-links{display:flex;flex-wrap:wrap;gap:16px;margin-top:16px;font-size:.92rem;font-weight:800}
+.store-logo{height:72px;width:auto;max-width:190px;object-fit:contain;margin:4px 0 14px;border-radius:14px}
 .store-links a{text-underline-offset:4px}
 
 /* flow */
@@ -197,12 +201,12 @@ details p{color:var(--muted);margin:12px 0 0}
 }
 @media(max-width:640px){
   .wrap{width:calc(100% - 32px)}section{padding:68px 0}.header-in{min-height:64px}.logo{font-size:1.18rem}
-  .header .btn{padding:8px 13px;font-size:.88rem}.hero{padding:42px 0 58px}.hero-main{height:430px;border-radius:30px}
+  .header .btn{padding:8px 13px;font-size:.88rem}.hero{padding:42px 0 58px}.hero-main{height:560px;border-radius:30px}
   .hero-card{left:14px;bottom:14px}.hero-badge{top:14px;right:14px}
   .quick-grid,.flow-grid,.merit-grid,.exp-grid,.product-grid,.compare-grid{grid-template-columns:1fr}
   .exp img{height:260px}.store-img img{height:250px}.store-body{padding:24px}.store dl{grid-template-columns:82px 1fr}
   .store-actions{grid-template-columns:1fr}.store-actions .wide{grid-column:auto}
-  .ginza-gallery{grid-template-rows:300px 210px}.maker img{height:460px}.sticky-cta{display:flex}.top-btn{bottom:92px;right:14px}
+  .ginza-gallery{grid-template-rows:300px 210px}.product-photo-strip{grid-template-columns:1fr!important}.product-photo-strip img{height:240px!important}.maker img{height:460px}.sticky-cta{display:flex}.top-btn{bottom:92px;right:14px}
   .footer{padding-bottom:128px}
 }
 </style>
@@ -210,7 +214,7 @@ details p{color:var(--muted);margin:12px 0 0}
 <body id="top">
 <header class="header">
   <div class="wrap header-in">
-    <a class="logo" href="#top">EPORASHE<small>STORE GUIDE</small></a>
+    <a class="logo" href="#top"><img src="images/logo_eporashe.png" alt="EPORASHE"><small>STORE GUIDE</small></a>
     <nav class="nav" aria-label="ページ内メニュー">
       <a href="#merits">店舗のメリット</a>
       <a href="#experiences">体験メニュー</a>
@@ -242,8 +246,8 @@ details p{color:var(--muted);margin:12px 0 0}
         <p class="hero-note">銀座・新宿・京都・大阪。仕事帰りや買い物のついでにも立ち寄りやすい店舗をご案内します。</p>
       </div>
       <div class="hero-visual">
-        <img class="hero-main" src="images/store_consultation.webp" alt="店舗カウンターでスキンケアについて相談する女性">
-        <div class="hero-badge">店舗ならではの体験</div>
+        <img class="hero-main" src="images/shinjuku_store_sitting.webp" alt="店舗の相談席に座ってスタッフと話す女性">
+        <div class="hero-badge">座って相談できる店舗</div>
         <div class="hero-card">
           <strong>ネットでは分からない、<br>「触れる・聞ける・受けられる」。</strong>
           <p>質感を確かめ、使い方を聞き、その場でケアまで受けられる。それが店舗に行く一番のメリットです。</p>
@@ -308,11 +312,12 @@ details p{color:var(--muted);margin:12px 0 0}
             <h3>エステ</h3>
             <p>落ち着いた空間で受けるフェイシャル・ボディケア。商品相談と合わせて、自分の肌と向き合う特別な時間を。</p>
             <ul><li>銀座店は移転プレオープン。エステは事前予約制</li><li>京都・大阪では肌育成フェイシャルも</li><li>来店前に予約先を確認できます</li></ul>
+            <div class="exp-thumbs"><img src="images/esthetic_room_brown_bright.webp" alt="店舗のエステルーム"><img src="images/esthetic_room_light_bright.webp" alt="店舗のエステベッド"></div>
             <a class="btn primary" href="#stores">エステを受けられる店舗を見る</a>
           </div>
         </article>
         <article class="exp" id="tobanyoku">
-          <img src="https://triplesun333.github.io/eporashe-tobanyoku/assets/experience_portrait.webp" alt="陶板浴で横になって休む女性">
+          <img src="images/tobanyoku_actual.webp" alt="店舗の陶板浴ベッド">
           <div class="exp-body">
             <div class="chips"><span class="chip">服のままOK</span><span class="chip">完全個室</span><span class="chip warm">約40℃</span></div>
             <h3>陶板浴</h3>
@@ -323,7 +328,7 @@ details p{color:var(--muted);margin:12px 0 0}
           </div>
         </article>
         <article class="exp" id="bijiris">
-          <img src="images/bijiris_sitting.webp" alt="ビジリスに座って骨盤底筋トレーニングを受ける女性">
+          <img src="images/bijiris_actual.webp" alt="新宿店でビジリスに座るお客様">
           <div class="exp-body">
             <div class="chips"><span class="chip">新宿店のみ</span><span class="chip">服のままOK</span><span class="chip warm">20分</span></div>
             <h3>ビジリス（美尻イス）</h3>
@@ -341,6 +346,7 @@ details p{color:var(--muted);margin:12px 0 0}
   <section class="ginza-feature" aria-labelledby="ginza-title">
     <div class="wrap ginza-grid">
       <div class="ginza-copy">
+        <img src="images/logo_27cosme_navy.png" alt="27cosme GINZA ロゴ" style="width:150px;height:150px;object-fit:cover;border-radius:28px;margin-bottom:24px">
         <p class="eyebrow">New Ginza store</p>
         <h2 id="ginza-title">新しくなった銀座店へ、<br>行ってみませんか。</h2>
         <p class="lead">27コスメ銀座店は、銀座一丁目に移転してプレオープンしました。華やかな照明と、商品が並ぶガラスの棚。写真で見るより、きっと行きたくなる空間です。</p>
@@ -378,6 +384,7 @@ details p{color:var(--muted);margin:12px 0 0}
           <div class="store-img"><img src="images/ginza_shelves.webp" alt="27コスメ銀座店の商品棚"><span class="store-status">移転プレオープン・駅から徒歩1分</span></div>
           <div class="store-body">
             <div class="store-title"><h3>27コスメ銀座店</h3><span class="area">GINZA</span></div>
+            <img class="store-logo" src="images/logo_27cosme_white.png" alt="27cosme GINZA ロゴ">
             <p class="store-catch">新しく生まれ変わった銀座店で、相談もエステも。</p>
             <div class="chips"><span class="chip">商品相談</span><span class="chip">フェイシャル</span><span class="chip">ボディ</span><span class="chip">陶板浴</span></div>
             <dl>
@@ -399,6 +406,7 @@ details p{color:var(--muted);margin:12px 0 0}
           <div class="store-img"><img src="https://d2w53g1q050m78.cloudfront.net/wwwtriplesuncojp/uploads/lp/myguide/store-shinjuku.jpg" alt="エポラーシェ新宿店の店内"><span class="store-status">駅から徒歩1分・ビジリス限定店</span></div>
           <div class="store-body">
             <div class="store-title"><h3>新宿店</h3><span class="area">SHINJUKU</span></div>
+            <img class="store-logo" src="images/logo_shinjuku.png" alt="EPORASHE Triplesun Shop SHINJUKU ロゴ">
             <p class="store-catch">仕事帰りに20分。相談も、陶板浴も、ビジリスも。</p>
             <div class="chips"><span class="chip">商品相談</span><span class="chip">陶板浴</span><span class="chip warm">ビジリスは新宿店のみ</span></div>
             <dl>
@@ -420,6 +428,7 @@ details p{color:var(--muted);margin:12px 0 0}
           <div class="store-img"><img src="https://d2w53g1q050m78.cloudfront.net/wwwtriplesuncojp/uploads/lp/myguide/store-kyoto.jpg" alt="エポラーシェ京都店の外観"><span class="store-status">定休日なし</span></div>
           <div class="store-body">
             <div class="store-title"><h3>京都店</h3><span class="area">KYOTO</span></div>
+            <img class="store-logo" src="images/logo_kyoto.png" alt="Triplesun Shop KYOTO ロゴ">
             <p class="store-catch">手に取って、相談して、エステまで。京都で楽しむエポラーシェ。</p>
             <div class="chips"><span class="chip">商品相談</span><span class="chip">エステ</span><span class="chip">陶板浴</span></div>
             <dl>
@@ -440,6 +449,7 @@ details p{color:var(--muted);margin:12px 0 0}
           <div class="store-img"><img src="https://d2w53g1q050m78.cloudfront.net/wwwtriplesuncojp/uploads/lp/myguide/store-osaka.jpg" alt="エポラーシェ大阪店の店内"><span class="store-status">心斎橋駅から徒歩3分</span></div>
           <div class="store-body">
             <div class="store-title"><h3>大阪店</h3><span class="area">OSAKA</span></div>
+            <img class="store-logo" src="images/logo_e.png" alt="EPORASHE エンブレム">
             <p class="store-catch">買い物のついでに、相談とケアをまとめて。</p>
             <div class="chips"><span class="chip">商品相談</span><span class="chip">エステ</span><span class="chip">陶板浴</span></div>
             <dl>
@@ -483,6 +493,11 @@ details p{color:var(--muted);margin:12px 0 0}
         <h2>店舗で相談するなら、<br>まずは「はじめの3品」から。</h2>
         <p class="lead">落とす、満たす、補う。役割の違う定番3品を知ると、毎日のお手入れがぐっと分かりやすくなります。</p>
       </div>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:26px" class="product-photo-strip">
+        <img src="images/store_shelves_mint.webp" alt="店舗の商品棚" style="width:100%;height:300px;object-fit:cover;border-radius:26px">
+        <img src="images/product_set.webp" alt="モイストクレンジングプラスとピューローションオメガ" style="width:100%;height:300px;object-fit:cover;border-radius:26px;background:#fff">
+        <img src="images/campaign_products.webp" alt="エポラーシェ商品のキャンペーンイメージ" style="width:100%;height:300px;object-fit:cover;border-radius:26px">
+      </div>
       <div class="product-grid">
         <article class="product">
           <img src="https://d2w53g1q050m78.cloudfront.net/wwwtriplesuncojp/uploads/lp/myguide/moist-cleansing-official.jpg" alt="モイストクレンジングプラス 250mL">
@@ -491,13 +506,13 @@ details p{color:var(--muted);margin:12px 0 0}
           <a class="btn ghost" href="https://www.triplesun.co.jp/shop/products/ec_548_single" target="_blank" rel="noopener">商品を見る →</a>
         </article>
         <article class="product">
-          <img src="https://d2w53g1q050m78.cloudfront.net/wwwtriplesuncojp/uploads/lp/myguide/pure-omega-official.jpg" alt="ピューローションオメガ 150mL">
+          <img src="images/product_lotion.webp" alt="ピューローションオメガ 150mL">
           <p class="step-label">STEP 02 / HYDRATE</p><h3>みずみずしいうるおいで、肌を満たす</h3>
           <p>ピューローションオメガ 150mL</p><div class="price"><strong>4,290円</strong><span>（税込）</span></div>
           <a class="btn ghost" href="https://www.triplesun.co.jp/shop/pages/keshosui" target="_blank" rel="noopener">化粧水を比較する →</a>
         </article>
         <article class="product">
-          <img src="https://d2w53g1q050m78.cloudfront.net/wwwtriplesuncojp/uploads/lp/myguide/rempli-official.jpg" alt="リンプル 30mL">
+          <img src="images/product_rempli.webp" alt="リンプル 30mL">
           <p class="step-label">STEP 03 / SERUM</p><h3>ハリ・ツヤを目指す美容液をプラス</h3>
           <p>リンプル 30mL</p><div class="price"><strong>9,680円</strong><span>（税込）</span></div>
           <a class="btn ghost" href="https://www.triplesun.co.jp/shop/products/ec_547_single" target="_blank" rel="noopener">商品を見る →</a>
@@ -560,7 +575,7 @@ details p{color:var(--muted);margin:12px 0 0}
 
 <footer class="footer">
   <div class="wrap footer-in">
-    <div><strong>EPORASHE</strong><br>自分の素肌を、もっと好きになる。</div>
+    <div><img src="images/logo_e.png" alt="EPORASHE エンブレム" style="width:64px;height:64px;object-fit:contain;border-radius:16px;margin-bottom:10px"><br><strong>EPORASHE</strong><br>自分の素肌を、もっと好きになる。</div>
     <div><a href="#merits">店舗のメリット</a>　<a href="#experiences">体験メニュー</a>　<a href="#stores">店舗・予約</a>　<a href="#products">はじめの3品</a></div>
     <div>※掲載内容・料金・営業時間は変更になる場合があります。</div>
   </div>
