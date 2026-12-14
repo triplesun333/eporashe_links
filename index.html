@@ -209,12 +209,53 @@ details p{color:var(--muted);margin:12px 0 0}
   .ginza-gallery{grid-template-rows:300px 210px}.product-photo-strip{grid-template-columns:1fr!important}.product-photo-strip img{height:240px!important}.maker img{height:460px}.sticky-cta{display:flex}.top-btn{bottom:92px;right:14px}
   .footer{padding-bottom:128px}
 }
-</style>
+
+/* unified redesign v13 */
+:root{--ink:#2b2320;--muted:#71645c;--paper:#fffdfa;--cream:#f7f0e8;--sand:#efe3d6;--green:#3a2e2a;--green2:#241b18;--terra:#b3402e;--gold:#a98a5f;--line:#e7ddd2;--shadow:0 16px 40px rgba(59,42,32,.10)}
+body{background:#fffdfa}
+.header{background:rgba(36,27,24,.97);border-bottom:0}
+.logo{color:#fff}.logo-text{font-family:Georgia,"Hiragino Mincho ProN",serif;font-size:1.5rem;letter-spacing:.24em;font-weight:500}
+.logo small{color:#d8bfae;letter-spacing:.34em}
+.nav{color:#f3e9df}.header .btn{background:#b3402e;color:#fff;border-color:#b3402e}
+.hero{background:linear-gradient(135deg,#fffdfa 0%,#f7f0e8 62%,#f3e4da 100%)}
+.hero h1 em{color:#b3402e}.eyebrow{color:#b3402e}
+.btn.primary{background:#b3402e}.btn.terra{background:#3a2e2a}.btn.light{color:#3a2e2a}
+.hero-main{height:640px;border-radius:28px}
+.hero-card{display:none}.hero-badge{background:#3a2e2a}
+.quick{background:#241b18}.quick-card span{color:#e0b7a4}
+.merits,.stores,.maker{background:#fffdfa}.experiences,.products,.faq{background:#f7f0e8}
+.merit,.exp,.store,.product,details{border-radius:22px;box-shadow:0 10px 30px rgba(59,42,32,.07)}
+.merit-photo{background:#f7f0e8;border-radius:26px}
+.chip{background:#f3e9df;color:#5b463b}.chip.warm{background:#f6e3da;color:#8f3524}
+.store-brand{display:none}.store-catch{color:#8f3524}.store dt{color:#3a2e2a}
+.area{color:#b3402e}.store-status{color:#3a2e2a}
+.flow{background:#3a2e2a}.step b{color:#e0b7a4}
+.compare{background:#fff;border:1px solid var(--line)}.compare em{color:#b3402e}
+.maker blockquote{border-left-color:#b3402e;background:#f7f0e8}
+.contact{background:#241b18}.footer{background:#171110}
+.product-photo-strip{display:none!important}
+.exp-thumbs img:nth-child(n+3){display:none}
+.top-btn{width:auto;height:auto;padding:12px 18px;border-radius:999px;background:#b3402e;color:#fff;border:0;font-size:.92rem;box-shadow:0 14px 34px rgba(143,53,36,.35)}
+.sticky-cta{background:rgba(36,27,24,.97)}.sticky-cta a:last-child{background:#b3402e}
+@media(max-width:640px){.hero-main{height:500px}.logo-text{font-size:1.15rem}.top-btn{bottom:92px}}
+
+/* official palette v14 */
+.header{background:rgba(33,70,58,.97)}
+.logo-official{height:44px;width:auto;filter:brightness(0) invert(1)}
+.header .btn{background:#fff;color:#21463a;border-color:#fff}
+.hero{background:linear-gradient(135deg,#fffdfa 0%,#f7f1e8 62%,#e9f0e9 100%)}
+.hero h1 em{color:#315c4d}.eyebrow{color:#a9764f}
+.btn.primary{background:#315c4d}.btn.terra{background:#b3402e}
+.quick{background:#21463a}.flow{background:#315c4d}.contact{background:#21463a}.footer{background:#17362d}
+.store-catch{color:#315c4d}.compare em{color:#315c4d}.maker blockquote{border-left-color:#315c4d}
+.top-btn{background:#315c4d;box-shadow:0 14px 34px rgba(33,70,58,.35)}
+.sticky-cta{background:rgba(33,70,58,.97)}.sticky-cta a:last-child{background:#b3402e}
+.store-map iframe{height:160px;pointer-events:none}.store-map a{font-size:.88rem}</style>
 </head>
 <body id="top">
 <header class="header">
   <div class="wrap header-in">
-    <a class="logo" href="#top"><img src="images/logo_eporashe.png" alt="EPORASHE"><small>STORE GUIDE</small></a>
+    <a class="logo" href="#top"><img class="logo-official" src="https://d2w53g1q050m78.cloudfront.net/wwwtriplesuncojp/uploads/assets/images/logo-new.svg" alt="EPORASHE エポラーシェ"></a>
     <nav class="nav" aria-label="ページ内メニュー">
       <a href="#merits">店舗のメリット</a>
       <a href="#experiences">体験メニュー</a>
@@ -246,7 +287,7 @@ details p{color:var(--muted);margin:12px 0 0}
         <p class="hero-note">銀座・新宿・京都・大阪。仕事帰りや買い物のついでにも立ち寄りやすい店舗をご案内します。</p>
       </div>
       <div class="hero-visual">
-        <img class="hero-main" src="images/eporashe_lotion_apply_cheeks.webp" alt="エポラーシェの化粧水を手のひらで頬になじませる女性">
+        <img class="hero-main" src="images/eporashe_lotion_apply_beautiful.webp" alt="エポラーシェの化粧水を手のひらで頬になじませる女性">
         <div class="hero-badge">手のひらでなじませる</div>
         <div class="hero-card">
           <strong>ネットでは分からない、<br>「触れる・聞ける・受けられる」。</strong>
@@ -286,7 +327,7 @@ details p{color:var(--muted);margin:12px 0 0}
         <article class="merit"><div class="merit-num">06</div><h3>予定のついでに寄りやすい</h3><p>新宿西口駅から徒歩1分、心斎橋駅から徒歩3分など、仕事帰りや買い物の前後にも組み込みやすい店舗があります。</p></article>
       </div>
       <div class="merit-photo">
-        <img src="images/after_salon.webp" alt="店舗でのケアを終えて街を歩く女性">
+        <img src="images/after_salon_beautiful.webp" alt="店舗でのケアを終えて街を歩く女性">
         <div class="merit-photo-copy">
           <p class="eyebrow">After your visit</p>
           <h3>帰り道まで、<br>少し気持ちが軽くなる。</h3>
@@ -306,13 +347,13 @@ details p{color:var(--muted);margin:12px 0 0}
       </div>
       <div class="exp-grid">
         <article class="exp">
-          <img src="images/esthetic_facial_lotion.webp" alt="エステで化粧水を使ったフェイシャルケアを受ける女性">
+          <img src="https://333esthe.com/wp-content/uploads/2018/03/esthe_photo01_1150-650.jpg" alt="エステでフェイシャルケアを受ける女性">
           <div class="exp-body">
             <div class="chips"><span class="chip">銀座・京都・大阪</span><span class="chip warm">要予約</span></div>
             <h3>エステ</h3>
             <p>落ち着いた空間で受けるフェイシャル・ボディケア。商品相談と合わせて、自分の肌と向き合う特別な時間を。</p>
             <ul><li>銀座店は移転プレオープン。エステは事前予約制</li><li>京都・大阪では肌育成フェイシャルも</li><li>来店前に予約先を確認できます</li></ul>
-            <div class="exp-thumbs"><img src="images/esthetic_ginza_device.webp" alt="27コスメ銀座店のエステ"><img src="images/esthetic_back.webp" alt="背中のボディケア"><img src="images/esthetic_facial_hands.webp" alt="手で行うフェイシャルケア"><img src="images/esthetic_room_light_bright.webp" alt="店舗のエステルーム"></div>
+            <div class="exp-thumbs"><img src="https://333esthe.com/wp-content/uploads/2018/11/facialesthe.jpg" alt="フェイシャルエステの手技"><img src="https://333esthe.com/wp-content/uploads/2018/11/bodyesthe.jpg" alt="ボディエステ"></div>
             <a class="btn primary" href="#stores">エステを受けられる店舗を見る</a>
           </div>
         </article>
@@ -403,7 +444,7 @@ details p{color:var(--muted);margin:12px 0 0}
         </article>
 
         <article class="store">
-          <div class="store-img"><img src="https://d2w53g1q050m78.cloudfront.net/wwwtriplesuncojp/uploads/lp/myguide/store-shinjuku.jpg" alt="エポラーシェ新宿店の店内"><span class="store-status">駅から徒歩1分・ビジリス限定店</span></div>
+          <div class="store-img"><img src="https://333esthe.com/wp-content/uploads/2026/09/IMG_0649-900x675.jpg" alt="エポラーシェ新宿店の店内"><span class="store-status">駅から徒歩1分・ビジリス限定店</span></div>
           <div class="store-body">
             <div class="store-title"><h3>新宿店</h3><span class="area">SHINJUKU</span></div>
             <span class="store-brand">EPORASHE SHINJUKU</span>
@@ -426,7 +467,7 @@ details p{color:var(--muted);margin:12px 0 0}
         </article>
 
         <article class="store">
-          <div class="store-img"><img src="https://d2w53g1q050m78.cloudfront.net/wwwtriplesuncojp/uploads/lp/myguide/store-kyoto.jpg" alt="エポラーシェ京都店の外観"><span class="store-status">定休日なし</span></div>
+          <div class="store-img"><img src="https://333esthe.com/wp-content/uploads/2018/12/kyoto_h17.jpg" alt="エポラーシェ京都店の外観"><span class="store-status">定休日なし</span></div>
           <div class="store-body">
             <div class="store-title"><h3>京都店</h3><span class="area">KYOTO</span></div>
             <span class="store-brand">EPORASHE KYOTO</span>
@@ -448,7 +489,7 @@ details p{color:var(--muted);margin:12px 0 0}
         </article>
 
         <article class="store">
-          <div class="store-img"><img src="https://d2w53g1q050m78.cloudfront.net/wwwtriplesuncojp/uploads/lp/myguide/store-osaka.jpg" alt="エポラーシェ大阪店の店内"><span class="store-status">心斎橋駅から徒歩3分</span></div>
+          <div class="store-img"><img src="https://333esthe.com/wp-content/uploads/2026/07/202606-4F%E3%82%A8%E3%82%B9%E3%83%86%E3%83%AB%E3%83%BC%E3%83%A0.jpg" alt="エポラーシェ大阪店の店内"><span class="store-status">心斎橋駅から徒歩3分</span></div>
           <div class="store-body">
             <div class="store-title"><h3>大阪店</h3><span class="area">OSAKA</span></div>
             <span class="store-brand">EPORASHE OSAKA</span>
@@ -532,7 +573,7 @@ details p{color:var(--muted);margin:12px 0 0}
 
   <section class="maker" id="maker">
     <div class="wrap maker-grid">
-      <img src="https://d2w53g1q050m78.cloudfront.net/wwwtriplesuncojp/uploads/lp/myguide/okae-miki-chair.jpg" alt="美容研究家 岡江美希">
+      <img src="images/okae_miki_chair.webp" alt="美容研究家 岡江美希" style="object-position:center 28%">
       <div>
         <p class="eyebrow">From Miki Okae</p>
         <h2>つくり手の言葉まで、<br>化粧品の一部です。</h2>
@@ -588,6 +629,6 @@ details p{color:var(--muted);margin:12px 0 0}
   <a href="#experiences">体験メニュー</a>
   <a href="#stores">店舗・予約</a>
 </nav>
-<a class="top-btn" href="#top" aria-label="トップに戻る">↑</a>
+<a class="top-btn" href="#top" aria-label="トップに戻る"><span aria-hidden="true">↑</span> トップへ</a>
 </body>
 </html>
