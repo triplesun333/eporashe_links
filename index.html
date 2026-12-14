@@ -140,7 +140,7 @@ section{padding:92px 0}
 .store-actions{display:grid;grid-template-columns:1fr 1fr;gap:11px;margin-top:24px}
 .store-actions .wide{grid-column:1/-1}
 .store-map{margin:18px 0 4px}.store-map iframe{width:100%;height:230px;border:0;border-radius:20px;display:block;background:#e9e2d8}.store-map a{display:inline-block;margin-top:8px;font-size:.9rem;font-weight:700}.store-links{display:flex;flex-wrap:wrap;gap:16px;margin-top:16px;font-size:.92rem;font-weight:800}
-.store-logo{height:72px;width:auto;max-width:190px;object-fit:contain;margin:4px 0 14px;border-radius:14px}
+.store-brand{display:inline-flex;margin:2px 0 12px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:var(--paper);color:var(--terra);font-family:Georgia,serif;font-size:.72rem;font-weight:700;letter-spacing:.18em}.exp img,.store-img img,.ginza-gallery img,.merit-photo img{filter:saturate(.97) contrast(1.02) brightness(1.02) sepia(.05)}
 .store-links a{text-underline-offset:4px}
 
 /* flow */
@@ -306,13 +306,13 @@ details p{color:var(--muted);margin:12px 0 0}
       </div>
       <div class="exp-grid">
         <article class="exp">
-          <img src="images/esthetic_treatment.webp" alt="エステサロンでフェイシャルケアを受ける女性">
+          <img src="images/esthetic_facial_lotion.webp" alt="エステで化粧水を使ったフェイシャルケアを受ける女性">
           <div class="exp-body">
             <div class="chips"><span class="chip">銀座・京都・大阪</span><span class="chip warm">要予約</span></div>
             <h3>エステ</h3>
             <p>落ち着いた空間で受けるフェイシャル・ボディケア。商品相談と合わせて、自分の肌と向き合う特別な時間を。</p>
             <ul><li>銀座店は移転プレオープン。エステは事前予約制</li><li>京都・大阪では肌育成フェイシャルも</li><li>来店前に予約先を確認できます</li></ul>
-            <div class="exp-thumbs"><img src="images/esthetic_room_brown_bright.webp" alt="店舗のエステルーム"><img src="images/esthetic_room_light_bright.webp" alt="店舗のエステベッド"></div>
+            <div class="exp-thumbs"><img src="images/esthetic_ginza_device.webp" alt="27コスメ銀座店のエステ"><img src="images/esthetic_back.webp" alt="背中のボディケア"><img src="images/esthetic_facial_hands.webp" alt="手で行うフェイシャルケア"><img src="images/esthetic_room_light_bright.webp" alt="店舗のエステルーム"></div>
             <a class="btn primary" href="#stores">エステを受けられる店舗を見る</a>
           </div>
         </article>
@@ -346,7 +346,6 @@ details p{color:var(--muted);margin:12px 0 0}
   <section class="ginza-feature" aria-labelledby="ginza-title">
     <div class="wrap ginza-grid">
       <div class="ginza-copy">
-        <img src="images/logo_27cosme_navy.png" alt="27cosme GINZA ロゴ" style="width:150px;height:150px;object-fit:cover;border-radius:28px;margin-bottom:24px">
         <p class="eyebrow">New Ginza store</p>
         <h2 id="ginza-title">新しくなった銀座店へ、<br>行ってみませんか。</h2>
         <p class="lead">27コスメ銀座店は、銀座一丁目に移転してプレオープンしました。華やかな照明と、商品が並ぶガラスの棚。写真で見るより、きっと行きたくなる空間です。</p>
@@ -384,7 +383,7 @@ details p{color:var(--muted);margin:12px 0 0}
           <div class="store-img"><img src="images/ginza_shelves.webp" alt="27コスメ銀座店の商品棚"><span class="store-status">移転プレオープン・駅から徒歩1分</span></div>
           <div class="store-body">
             <div class="store-title"><h3>27コスメ銀座店</h3><span class="area">GINZA</span></div>
-            <img class="store-logo" src="images/logo_27cosme_white.png" alt="27cosme GINZA ロゴ">
+            <span class="store-brand">27COSME GINZA</span>
             <p class="store-catch">新しく生まれ変わった銀座店で、相談もエステも。</p>
             <div class="chips"><span class="chip">商品相談</span><span class="chip">フェイシャル</span><span class="chip">ボディ</span><span class="chip">陶板浴</span></div>
             <dl>
@@ -407,7 +406,7 @@ details p{color:var(--muted);margin:12px 0 0}
           <div class="store-img"><img src="https://d2w53g1q050m78.cloudfront.net/wwwtriplesuncojp/uploads/lp/myguide/store-shinjuku.jpg" alt="エポラーシェ新宿店の店内"><span class="store-status">駅から徒歩1分・ビジリス限定店</span></div>
           <div class="store-body">
             <div class="store-title"><h3>新宿店</h3><span class="area">SHINJUKU</span></div>
-            <img class="store-logo" src="images/logo_shinjuku.png" alt="EPORASHE Triplesun Shop SHINJUKU ロゴ">
+            <span class="store-brand">EPORASHE SHINJUKU</span>
             <p class="store-catch">仕事帰りに20分。相談も、陶板浴も、ビジリスも。</p>
             <div class="chips"><span class="chip">商品相談</span><span class="chip">陶板浴</span><span class="chip warm">ビジリスは新宿店のみ</span></div>
             <dl>
@@ -430,7 +429,7 @@ details p{color:var(--muted);margin:12px 0 0}
           <div class="store-img"><img src="https://d2w53g1q050m78.cloudfront.net/wwwtriplesuncojp/uploads/lp/myguide/store-kyoto.jpg" alt="エポラーシェ京都店の外観"><span class="store-status">定休日なし</span></div>
           <div class="store-body">
             <div class="store-title"><h3>京都店</h3><span class="area">KYOTO</span></div>
-            <img class="store-logo" src="images/logo_kyoto.png" alt="Triplesun Shop KYOTO ロゴ">
+            <span class="store-brand">EPORASHE KYOTO</span>
             <p class="store-catch">手に取って、相談して、エステまで。京都で楽しむエポラーシェ。</p>
             <div class="chips"><span class="chip">商品相談</span><span class="chip">エステ</span><span class="chip">陶板浴</span></div>
             <dl>
@@ -452,7 +451,7 @@ details p{color:var(--muted);margin:12px 0 0}
           <div class="store-img"><img src="https://d2w53g1q050m78.cloudfront.net/wwwtriplesuncojp/uploads/lp/myguide/store-osaka.jpg" alt="エポラーシェ大阪店の店内"><span class="store-status">心斎橋駅から徒歩3分</span></div>
           <div class="store-body">
             <div class="store-title"><h3>大阪店</h3><span class="area">OSAKA</span></div>
-            <img class="store-logo" src="images/logo_e.png" alt="EPORASHE エンブレム">
+            <span class="store-brand">EPORASHE OSAKA</span>
             <p class="store-catch">買い物のついでに、相談とケアをまとめて。</p>
             <div class="chips"><span class="chip">商品相談</span><span class="chip">エステ</span><span class="chip">陶板浴</span></div>
             <dl>
@@ -579,7 +578,7 @@ details p{color:var(--muted);margin:12px 0 0}
 
 <footer class="footer">
   <div class="wrap footer-in">
-    <div><img src="images/logo_e.png" alt="EPORASHE エンブレム" style="width:64px;height:64px;object-fit:contain;border-radius:16px;margin-bottom:10px"><br><strong>EPORASHE</strong><br>自分の素肌を、もっと好きになる。</div>
+    <div><strong>EPORASHE</strong><br>自分の素肌を、もっと好きになる。</div>
     <div><a href="#merits">店舗のメリット</a>　<a href="#experiences">体験メニュー</a>　<a href="#stores">店舗・予約</a>　<a href="#products">はじめの3品</a></div>
     <div>※掲載内容・料金・営業時間は変更になる場合があります。</div>
   </div>
